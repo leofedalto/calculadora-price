@@ -1,0 +1,7 @@
+pandas
+sqlalchemy
+python-dotenv
+tabulate
+pymysql
+streamlit
+openpyxl

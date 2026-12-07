@@ -1,0 +1,15 @@
+services:
+  calculadora:
+    build: .
+    container_name: streamlit_calculadora-price
+    restart: always
+    ports:
+      - "8501:8501" # Porta 8502 no servidor Linux
+    env_file:
+      - .env # O Docker vai ler as variáveis deste arquivo local
+    networks:
+      - app_network
+
+networks:
+  app_network:
+    driver: bridge
